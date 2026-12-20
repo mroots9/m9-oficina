@@ -132,12 +132,12 @@ h2.segundo { margin-top: 56px; font-size: clamp(28px, 3vw, 40px); }
 
 @media (max-width: 760px) {
   body { font-size: 17px; }
-  .topo { padding: 14px 18px; }
+  .topo { padding: 14px 18px; background: rgba(10,12,16,.94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linha); }
   .folha-ind, .topo .cta { display: none; }
   .marca .nome { font-size: 22px; }
   .palco { --dx:0px; }
   .cena { -webkit-mask-image:none; mask-image:none; bottom:42%; }
-  .foto { object-position:72% 45%; }
+  .foto, video.trans { object-position:72% 45%; }
   .veu { background: linear-gradient(0deg, rgba(10,12,16,1) 0%, rgba(10,12,16,1) 40%, rgba(10,12,16,0) 60%); }
   .folha { align-items: flex-end; padding: 52svh 18px 90px; min-height: 120svh; }
   .folha:first-child { min-height: 100svh; }

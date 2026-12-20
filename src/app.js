@@ -32,7 +32,19 @@ const naTela = (p, img) => { const c = caixaImg(img); return { x: c.x + p.x * c.
 
 // ---------- vídeos de transição (opcionais): data-trans="i" vai da parada i para i+1 ----------
 const trans = [...document.querySelectorAll('video.trans')].map((v) => ({ v, i: Number(v.dataset.trans), pronto: false }));
-trans.forEach((t) => { t.v.muted = true; t.v.playsInline = true; t.v.addEventListener('loadeddata', () => { t.pronto = true; }); if (t.v.readyState >= 2) t.pronto = true; });
+// o vídeo só entra quando já desenhou um quadro de verdade (iPhone não pinta nada antes de um play);
+// até lá, a troca usa a fusão das fotos, então nunca aparece tela preta
+function escorvar(t) {
+  if (t.escorvado) return; t.escorvado = true;
+  const p = t.v.play(); if (p && p.then) p.then(() => { t.v.pause(); t.v.currentTime = 0; }).catch(() => { t.escorvado = false; });
+}
+trans.forEach((t) => {
+  t.v.muted = true; t.v.playsInline = true;
+  const marca = () => { if (t.v.readyState >= 2) t.pronto = true; };
+  if (t.v.requestVideoFrameCallback) t.v.requestVideoFrameCallback(marca); t.v.addEventListener('seeked', marca); t.v.addEventListener('playing', marca);
+  t.v.addEventListener('loadeddata', () => escorvar(t)); if (t.v.readyState >= 2) escorvar(t);
+});
+['scroll', 'pointerdown', 'touchstart'].forEach((ev) => addEventListener(ev, () => trans.forEach(escorvar), { passive: true, once: true }));
 
 // ---------- estado e interface (calculadora, chave antes/depois, produtos, WhatsApp) ----------
 const estado = { escolha: null, horas: null, horasNum: 0, chaveUsuario: null, autoDepois: false, produto: 'atendimento', introFeita: false };
@@ -125,7 +137,8 @@ function quadro(agora) {
   const autoDepois = f > 2.4; if (autoDepois !== estado.autoDepois) { estado.autoDepois = autoDepois; estado.atualizaChave(); }
 
   // paradas: a parada i fica cheia até 55% da folha; no resto, empurra a câmera para o foco e funde com a próxima
-  const i0 = Math.min(paradas.length - 1, Math.floor(f)), k = ease(faixa(0.55, 1, f - i0));
+  // a Folha 1 só troca depois do mergulho da lente (até 0,75); as outras trocam no fim da folha
+  const i0 = Math.min(paradas.length - 1, Math.floor(f)), k = ease(faixa(i0 === 0 ? 0.78 : 0.55, 1, f - i0));
   const tv = trans.find((x) => x.i === i0 && x.pronto);
   paradas.forEach((p, i) => {
     let op = 0, esc = 1, ox = 0, oy = 0;
