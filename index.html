@@ -1,115 +1,94 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>M9 Oficina · Todo gargalo tem endereço</title>
-<meta name="description" content="A M9 Oficina acha o ponto exato onde a sua empresa trava e constrói ali a ferramenta com IA que destrava. Também fazemos sites e conteúdo.">
-<meta name="theme-color" content="#0A0C10">
-<link rel="alternate" hreflang="pt-BR" href="./">
-<link rel="alternate" hreflang="en" href="en/">
-<link rel="alternate" hreflang="x-default" href="./">
-<meta property="og:title" content="M9 Oficina · Todo gargalo tem endereço"><meta property="og:description" content="A M9 Oficina acha o ponto exato onde a sua empresa trava e constrói ali a ferramenta com IA que destrava. Também fazemos sites e conteúdo."><meta property="og:image" content="midia/f1-loja.jpg">
-<link rel="preload" href="midia/f1-loja.jpg" as="image">
-<link rel="stylesheet" href="fontes/fontes.css">
+<title>M9 Oficina | Websites that bring people in</title>
+<meta name="description" content="We design, write and build websites for small businesses. Then we help you grow with video and tech solutions. Based in Brazil.">
+<meta name="theme-color" content="#060C1A">
+<link rel="canonical" href="https://mroots9.github.io/m9-oficina/">
+<link rel="alternate" hreflang="en" href="https://mroots9.github.io/m9-oficina/"><link rel="alternate" hreflang="pt-BR" href="https://mroots9.github.io/m9-oficina/pt/"><link rel="alternate" hreflang="x-default" href="https://mroots9.github.io/m9-oficina/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="M9 Oficina"><meta property="og:title" content="M9 Oficina | Websites that bring people in"><meta property="og:description" content="We design, write and build websites for small businesses. Then we help you grow with video and tech solutions. Based in Brazil."><meta property="og:url" content="https://mroots9.github.io/m9-oficina/"><meta property="og:image" content="https://mroots9.github.io/m9-oficina/midia/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="midia/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="src/estilo.css">
+<script>(()=>{const r=document.documentElement,q=new URLSearchParams(location.search);r.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches&&!q.has('motion'))r.classList.add('calmo')})()</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"M9 Oficina","url":"https://mroots9.github.io/m9-oficina/","description":"We design, write and build websites for small businesses. Then we help you grow with video and tech solutions. Based in Brazil.","image":"https://mroots9.github.io/m9-oficina/midia/og.jpg","address":{"@type":"PostalAddress","addressCountry":"BR"},"areaServed":"Worldwide","availableLanguage":["en","pt-BR"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Websites"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Video"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tech solutions"}}]}</script>
 </head>
 <body>
-<a class="pular" href="#f6">Pular para o diagnóstico</a>
-<div class="palco" id="palco" aria-hidden="true">
-  <div class="cena" id="cena">
-    <div class="parada" data-p="0"><img class="foto" src="midia/f1-loja.jpg" alt=""><div class="janela" id="janela"><img class="foto" src="midia/f1-raiox.jpg" alt=""><img class="foto luzes" src="midia/f1-luzes.png" alt=""><img class="foto fila" src="midia/f1-fila.png" alt=""></div></div>
-    <div class="parada" data-p="1"><img class="foto" src="midia/f2.jpg" alt="" loading="lazy"><img class="foto luzes" src="midia/f2-luzes.png" alt="" loading="lazy"><img class="foto fila" src="midia/f2-fila.png" alt="" loading="lazy"></div>
-    <div class="parada" data-p="2"><img class="foto" src="midia/f3-antes.jpg" alt="" loading="lazy"><img class="foto luzes" src="midia/f3-luzes.png" alt="" loading="lazy"><img class="foto fila" src="midia/f3-fila.png" alt="" loading="lazy"><img class="foto depois" id="f3depois" src="midia/f3-depois.jpg" alt="" loading="lazy"></div>
-    <div class="parada" data-p="3"><img class="foto" src="midia/f4-secretario.jpg" alt="" loading="lazy"><img class="foto depois" id="f4gerente" src="midia/f4-gerente.jpg" alt="" loading="lazy"></div>
-    <div class="parada" data-p="4"><img class="foto" src="midia/f5.jpg" alt="" loading="lazy"></div>
-    <div class="parada" data-p="5"><img class="foto" src="midia/f6.jpg" alt="" loading="lazy"><span class="pulso" id="pulso"></span></div>
-    <video class="trans" data-trans="0" src="midia/t12.mp4" preload="auto" muted playsinline></video><video class="trans" data-trans="1" src="midia/t23.mp4" preload="auto" muted playsinline></video><video class="trans" data-trans="2" src="midia/t34.mp4" preload="auto" muted playsinline></video><video class="trans" data-trans="3" src="midia/t45.mp4" preload="auto" muted playsinline></video><video class="trans" data-trans="4" src="midia/t56.mp4" preload="auto" muted playsinline></video>
-    <canvas id="poeira"></canvas>
-  </div>
-  <div class="sombra-lente" id="sombra"></div>
-  <div class="grao"></div>
-  <div class="lente" id="lente"><img src="midia/lente.png" alt=""><span class="vidro" id="vidro"></span><span class="marca-m9">M9</span></div>
-</div>
-<div class="veu"></div>
-<div class="etiqueta" id="etiqueta" aria-hidden="true"></div>
-
+<a class="pular" href="#start">Skip to contact</a>
 <header class="topo">
-  <a class="marca" href="#f1" aria-label="M9 Oficina"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="5" y="5" width="24" height="24" fill="none" stroke="#EEF1F4" stroke-width="1.6"/><path d="M11 5v-3M17 5v-3M23 5v-3M5 11h-3M5 17h-3M5 23h-3" stroke="#EEF1F4" stroke-width="1.4"/><circle cx="21" cy="20" r="3.2" fill="#FFB238"/></svg><span class="nome">M9<small>OFICINA</small></span></a>
-  <div class="acoes-topo">
-    <span class="folha-ind" id="folhaInd">FOLHA <b>01</b>/06</span>
-    <nav class="idioma" aria-label="Idioma / Language"><a href="./" hreflang="pt-BR" aria-current="true">PT</a><a href="en/" hreflang="en" >EN</a></nav>
-    <a class="cta" data-wa-principal href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Diagnóstico gratuito</a>
-  </div>
+  <a class="marca" href="#top" aria-label="M9 Oficina"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 5h24v24H5zM11 5V2M17 5V2M23 5V2M5 11H2M5 17H2M5 23H2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="21" cy="20" r="3.4" fill="#FFB238"/></svg><span>M9 <small>Oficina</small></span></a>
+  <nav class="menu"><a href="#websites">Websites</a><a href="#video">Video</a><a href="#tech">Tech solutions</a></nav>
+  <nav class="idioma" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="page">EN</a><a href="pt/" hreflang="pt-BR" lang="pt-BR">PT</a></nav>
+  <a class="botao" href="#start">Start my website</a>
 </header>
 
 <main>
-  <section class="folha" id="f1" data-folha="0"><div class="bloco">
-    <span class="rotulo">FOLHA 01 · SUPERFÍCIE</span>
-    <h1>Sua empresa trava num ponto que você não vê.</h1>
-    <p class="apoio">A gente acha esse ponto e constrói ali a ferramenta com IA que destrava. Sem trocar o que você já usa.</p>
-    <div class="botoes"><a class="cta" data-wa-principal href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Diagnóstico gratuito</a><a class="cta sec" href="#f2">Passe a lente pela loja</a></div>
-    <ul class="frentes"><li><b>01 · GARGALOS E IA</b><span>Achamos onde a operação trava e construímos a ferramenta.</span></li><li><b>02 · SITES</b><span>Sites rápidos e marcantes, como este.</span></li><li><b>03 · CONTEÚDO</b><span>Redes sociais, vídeos e marketing.</span></li></ul>
-  </div></section>
+<section class="abre" id="top"><div class="abre-fixo">
+  <div class="cena" role="img" aria-label="Scale model of a corner shop at dusk, lights on and door open"><div class="quadro" id="fachada">
+    <img src="midia/aberta-1672.webp" srcset="midia/aberta-1672.webp 1672w, midia/aberta-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" fetchpriority="high">
+    <div class="plano"><span class="letreiro " style="transform:matrix3d(0.23563133,0.0115853,0,-0.00002323,-0.00176742,0.3282891,0,-1.5e-7,0,0,1,0,685,202,0,1)"><b data-letreiro>Your name here</b></span></div>
+    <img src="midia/fechada-1672.webp" srcset="midia/fechada-1672.webp 1672w, midia/fechada-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" class="noite">
+  </div></div>
+  <div class="abre-texto">
+    <div class="abre-titulo"><h1>Websites that bring people in.</h1><p>We design, write and build yours. Customers find you, trust you and get in touch.</p></div>
+    <form class="nome" data-ir="#start"><label for="nome1">Put your name on the door</label><div><input id="nome1" data-nome-campo type="text" maxlength="28" autocomplete="organization" placeholder="Your business name" enterkeyhint="done"><button class="botao" type="submit">Start my website</button></div>
+      <p class="brasil"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M8 19s6.4-6.2 6.4-11A6.4 6.4 0 0 0 1.6 8C1.6 12.8 8 19 8 19Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8" r="2.2" fill="currentColor"/></svg>Based in Brazil. Open to the world.</p></form>
+  </div>
+</div></section>
 
-  <section class="folha alta" id="f2" data-folha="1"><div class="bloco">
-    <span class="rotulo">FOLHA 02 · DIAGNÓSTICO</span>
-    <h2>Todo gargalo tem endereço.</h2>
-    <p class="apoio">A gente entra na sua operação, segue o caminho de cada pedido e marca onde ele para. No nosso mapa, esse ponto se chama M9.</p>
-    <p class="pergunta" id="q">Onde mais trava na sua empresa hoje?</p>
-    <fieldset class="opcoes" aria-labelledby="q"><label><input type="radio" name="gargalo" value="vendas"> Pedido do WhatsApp digitado de novo no caixa</label><label><input type="radio" name="gargalo" value="financeiro"> Planilha que só uma pessoa entende</label><label><input type="radio" name="gargalo" value="estoque"> Estoque conferido no papel</label><label><input type="radio" name="gargalo" value="atendimento"> Atendimento que trava no horário de pico</label><label><input type="radio" name="gargalo" value="outro"> Outro ponto: eu conto na conversa</label></fieldset>
-    <div class="conta"><h3>Faça a conta com os seus números.</h3><div class="campo"><label for="vezes">Quantas vezes por dia isso acontece?</label><div class="passo"><button type="button" data-passo="vezes" data-d="-1" aria-label="−">−</button><input id="vezes" type="number" inputmode="numeric" min="0" max="999" placeholder="—" value=""><button type="button" data-passo="vezes" data-d="1" aria-label="+">+</button></div></div><div class="campo"><label for="minutos">Quantos minutos se perdem em cada vez?</label><div class="passo"><button type="button" data-passo="minutos" data-d="-1" aria-label="−">−</button><input id="minutos" type="number" inputmode="numeric" min="0" max="999" placeholder="—" value=""><button type="button" data-passo="minutos" data-d="1" aria-label="+">+</button></div></div><div class="campo"><label for="dias">Quantos dias você abre por mês?</label><div class="passo"><button type="button" data-passo="dias" data-d="-1" aria-label="−">−</button><input id="dias" type="number" inputmode="numeric" min="0" max="999" placeholder="—" value=""><button type="button" data-passo="dias" data-d="1" aria-label="+">+</button></div></div>
-      <p class="resultado" aria-live="polite"><span id="horas">—</span> horas por mês.</p>
-      <p class="nota">Conta feita só com os números que você informou. Não é promessa de resultado.</p></div>
-  </div></section>
-
-  <section class="folha alta" id="f3" data-folha="2"><div class="bloco">
-    <span class="rotulo">FOLHA 03 · FERRAMENTA</span>
-    <h2>No ponto exato, a ferramenta exata.</h2>
-    <p class="apoio">Nada de trocar tudo por um sistema gigante. A gente constrói uma ferramenta com IA do tamanho do seu gargalo: pode ser um agente, uma automação, um painel ou um sistema sob medida.</p>
-    <div class="exemplo"><span class="selo">EXEMPLO ILUSTRATIVO</span><p id="exemplo">A contagem sai do papel e o estoque se atualiza a cada venda.</p></div>
-    <h2 class="segundo">Encaixa no que você já usa.</h2>
-    <p class="apoio">Seu sistema de gestão, o caixa, a planilha, o WhatsApp: fica tudo onde está. A ferramenta conversa com eles.</p>
-    <div class="chave" role="group"><button type="button" id="bAntes" aria-pressed="true">ANTES</button><button type="button" id="bDepois" aria-pressed="false">DEPOIS</button></div>
-    <p class="chave-texto" id="chaveTexto">A fila parada no ponto. Exemplo ilustrativo.</p>
-  </div></section>
-
-  <section class="folha alta" id="f4" data-folha="3"><div class="bloco">
-    <span class="rotulo">FOLHA 04 · PRODUTOS</span>
-    <h2>Duas ferramentas que a gente já construiu.</h2>
-    <div class="cartoes">
-      <button type="button" class="cartao" data-produto="atendimento" aria-pressed="true"><b>O Secretário</b><span>Um agente de IA que atende seus clientes no WhatsApp. Produto nosso, por assinatura.</span><em>EXEMPLO ILUSTRATIVO</em>
-        <span class="demo on" data-demo="atendimento"><span class="bolha cli">Oi! Vocês entregam hoje?</span><span class="bolha ag">Entregamos sim, até as 21h. Quer que eu monte o pedido?</span><span class="bolha cli">Quero 2 do combo da casa.</span></span></button>
-      <a class="cta sec" href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20conhecer%20O%20Secret%C3%A1rio.">Conhecer O Secretário →</a>
-      <button type="button" class="cartao" data-produto="vitrine" aria-pressed="false"><b>Gerente de Redes</b><span>Pesquisa tendências e planeja o mês de conteúdo da sua marca, combinando vários modelos de IA.</span><em>EXEMPLO ILUSTRATIVO</em>
-        <span class="demo" data-demo="vitrine"><span class="mes"><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class="ok"></i><i class=""></i><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class=""></i><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class=""></i><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class=""></i><i class="ok"></i><i class=""></i><i class=""></i></span></span></button>
-      <a class="cta sec" href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20conhecer%20o%20Gerente%20de%20Redes.">Conhecer o Gerente de Redes →</a>
+<section class="sites" id="websites">
+  <div class="toldo" aria-hidden="true"></div>
+  <h2>What could yours look like?</h2>
+  <div class="vitrine">
+    <div class="escolha">
+      <div role="tablist" aria-label="What could yours look like?"><button role="tab" type="button" id="tab-restaurant" aria-controls="mostra" aria-selected="true" data-site="sites/restaurant/">Restaurant</button><button role="tab" type="button" id="tab-contractor" aria-controls="mostra" aria-selected="false" tabindex="-1" data-site="sites/contractor/">Contractor</button><button role="tab" type="button" id="tab-barbershop" aria-controls="mostra" aria-selected="false" tabindex="-1" data-site="sites/barbershop/">Barbershop</button><button role="tab" type="button" id="tab-dentist" aria-controls="mostra" aria-selected="false" tabindex="-1" data-site="sites/dentist/">Dentist</button></div>
+      <p class="nota">Concept sites by M9 Oficina. <a id="abrirSite" href="sites/restaurant/" target="_blank" rel="noopener">Open this one</a></p></div>
+    <div class="mostra" id="mostra" role="tabpanel" aria-labelledby="tab-restaurant">
+      <div class="navegador"><div class="navegador-topo"><i></i><i></i><i></i><span data-endereco>yourname.com</span></div><div class="tela" data-tela="1280"></div></div>
+      <div class="telefone"><div class="tela" data-tela="390"></div></div>
     </div>
-  </div></section>
+  </div>
+  <div class="inclui"><div><h3>Every website includes</h3><a class="botao" href="#start">Start my website</a></div><ul><li>A design made for your business</li><li>Words written for you</li><li>Fast pages on any phone</li><li>One tap to call, book or message</li><li>Setup for Google search</li></ul><p>Need just one page for an ad? We build landing pages too.</p></div>
+</section>
 
-  <section class="folha alta" id="f5" data-folha="4"><div class="bloco">
-    <span class="rotulo">FOLHA 05 · SITES E CONTEÚDO</span>
-    <h2>A mesma lente, virada para a rua.</h2>
-    <p class="apoio">Do lado de fora, sua empresa é o que as pessoas veem: o site e o conteúdo. A gente cuida dos dois com o mesmo método: olhar primeiro, produzir depois.</p>
-    <div class="cartoes">
-      <div class="cartao"><b>Sites</b><span>Sites que carregam rápido, explicam o que você faz e levam o cliente até a conversa. Este aqui é um exemplo.</span></div>
-      <a class="cta sec" href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20um%20site%20para%20a%20minha%20empresa.">Falar sobre um site →</a>
-      <div class="cartao"><b>Conteúdo</b><span>Redes sociais, vídeos feitos com IA e conteúdo de marketing. Hoje a gente já cuida da mídia de um cliente de food service.</span></div>
-      <a class="cta sec" href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20conte%C3%BAdo%20para%20a%20minha%20marca.">Falar sobre conteúdo →</a>
-    </div>
-  </div></section>
+<section class="passos" id="how"><div class="passos-fixo">
+  <div class="cena" aria-hidden="true"><div class="quadro">
+    <img src="midia/planta-1672.webp" srcset="midia/planta-1672.webp 1672w, midia/planta-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" loading="lazy" decoding="async"><div class="plano"><span class="letreiro traco" style="transform:matrix3d(0.23563133,0.0115853,0,-0.00002323,-0.00176742,0.3282891,0,-1.5e-7,0,0,1,0,685,202,0,1)"><b data-letreiro>Your name here</b></span></div>
+    <div class="camada" id="obra"><img src="midia/obra-1672.webp" srcset="midia/obra-1672.webp 1672w, midia/obra-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" loading="lazy" decoding="async"><div class="plano"><span class="letreiro lapis" style="transform:matrix3d(0.23563133,0.0115853,0,-0.00002323,-0.00176742,0.3282891,0,-1.5e-7,0,0,1,0,685,202,0,1)"><b data-letreiro>Your name here</b></span></div></div>
+    <div class="camada" id="pronta"><img src="midia/aberta-1672.webp" srcset="midia/aberta-1672.webp 1672w, midia/aberta-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" loading="lazy" decoding="async"><div class="plano"><span class="letreiro " style="transform:matrix3d(0.23563133,0.0115853,0,-0.00002323,-0.00176742,0.3282891,0,-1.5e-7,0,0,1,0,685,202,0,1)"><b data-letreiro>Your name here</b></span></div></div>
+    <i class="nivel" id="nivel"></i>
+  </div></div>
+  <div class="passos-texto"><h2>Three steps and you’re open.</h2><ol id="lista-passos"><li class="ativo"><b>Talk</b> <span>You tell us what you do and who you want to reach.</span></li><li><b>Build</b> <span>We design and write it. You review it and ask for changes.</span></li><li><b>Open</b> <span>We put it online, with your name on the door.</span></li></ol></div>
+</div></section>
 
-  <section class="folha" id="f6" data-folha="5"><div class="bloco">
-    <span class="rotulo">FOLHA 06 · M9</span>
-    <h2>Vamos achar o seu ponto M9?</h2>
-    <p class="apoio">O diagnóstico é gratuito e acontece numa conversa no WhatsApp, sem termo técnico. Você conta como é o seu dia e a gente diz onde olharia primeiro.</p>
-    <p class="resumo" id="resumo">Seu mapa até aqui: <span id="resumoTxt"></span></p>
-    <div class="botoes"><a class="cta" id="ctaFinal" data-wa-principal href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Diagnóstico gratuito no WhatsApp →</a></div>
-  </div></section>
+<section class="video" id="video">
+  <div class="cena" aria-hidden="true"><div class="quadro"><img src="midia/filme-1672.webp" srcset="midia/filme-1672.webp 1672w, midia/filme-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" loading="lazy" decoding="async"><div class="plano"><span class="letreiro " style="transform:matrix3d(0.39334416,0.06768231,0,0.00012029,-0.00089464,0.41582691,0,-0.00000366,0,0,1,0,244.5,104.5,0,1)"><b data-letreiro>Your name here</b></span></div></div></div>
+  <div class="video-texto"><h2>Videos that make people stop.</h2><p>Once your website is open, give people a reason to visit. Send us your footage and we edit it. No footage? We create it.</p><p class="nota">For Instagram, TikTok, YouTube and your website.</p></div>
+  <div class="telefone rolo"><video id="rolo" muted loop playsinline preload="none" poster="midia/rolo-en.jpg" data-src="midia/rolo-en.mp4" aria-label="Short vertical video made by M9 Oficina: a corner shop that does not exist, filmed with AI"></video><button type="button" id="rolo-bt" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-tocar" d="M8 5v14l11-7z" fill="currentColor"/><path class="ico-pausar" d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button></div>
+</section>
+
+<section class="tech" id="tech">
+  <div class="cena" aria-hidden="true"><div class="quadro" id="dentro"><img src="midia/dentro-1672.webp" srcset="midia/dentro-1672.webp 1672w, midia/dentro-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" loading="lazy" decoding="async"><div class="plano"><span class="letreiro " style="transform:matrix3d(0.23274322,0.01068589,0,-0.00002594,-0.00177872,0.32495074,0,-1.6e-7,0,0,1,0,683,202.5,0,1)"><b data-letreiro>Your name here</b></span></div><div class="penumbra"></div></div></div>
+  <div class="tech-texto"><h2>Tech that takes work off your plate.</h2><p>More customers, more messages, more spreadsheets. We build the tools that handle them.</p><ul id="tarefas"><li><button type="button" data-comodo="0">Answer customers and book appointments</button></li><li><button type="button" data-comodo="1">See sales, stock and money on one screen</button></li><li><button type="button" data-comodo="2">Connect the apps you already use</button></li></ul><p class="nota">We made O Secretário, an AI agent that answers customers on WhatsApp.</p></div>
+</section>
+
+<section class="fim" id="start">
+  <div class="cena" aria-hidden="true"><div class="quadro"><img src="midia/porta-1672.webp" srcset="midia/porta-1672.webp 1672w, midia/porta-2560.webp 2560w" sizes="(max-width: 760px) 560px, max(100vw, 178vh)" width="1672" height="941" alt="" loading="lazy" decoding="async"><div class="plano"><span class="letreiro " style="transform:matrix3d(0.47952128,0,0,0,0.00166667,0.48,0,0,0,0,1,0,582,164.5,0,1)"><b data-letreiro>Your name here</b></span></div></div></div>
+  <form class="fim-texto" id="contato" action="https://wa.me/5519993966375" target="_blank" rel="noopener">
+    <h2>Come on in.</h2><p>Tell us about your business. We’ll write back with ideas for your website.</p>
+    <label for="nome2">Business name</label><input id="nome2" data-nome-campo type="text" maxlength="28" autocomplete="organization" placeholder="Your business name">
+    <fieldset><legend>I’m interested in</legend><label class="opcao"><input type="checkbox" name="quero" value="a website" checked><span>Website</span></label><label class="opcao"><input type="checkbox" name="quero" value="a landing page"><span>Landing page</span></label><label class="opcao"><input type="checkbox" name="quero" value="video"><span>Video</span></label><label class="opcao"><input type="checkbox" name="quero" value="tech solutions"><span>Tech solutions</span></label></fieldset>
+    <div class="fim-botoes"><button class="botao grande" type="submit">Send on WhatsApp</button></div>
+    <p class="nota">WhatsApp opens with your message ready.</p>
+  </form>
+</section>
 </main>
-<footer class="rodape"><span>M9 Oficina</span><span>Ferramentas com IA, sites e conteúdo</span><span>Ferramentas com IA para a sua operação</span><span>Brasil</span></footer>
-<div class="barra"><a class="cta" data-wa-principal href="https://wa.me/5519993966375?text=Oi%2C%20M9!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Diagnóstico gratuito</a></div>
-<script id="textos" type="application/json">{"lang":"pt","comodos":{"vendas":["VENDAS","Balcão e caixa. Onde o pedido vira venda."],"atendimento":["ATENDIMENTO","WhatsApp e telefone. Onde o cliente espera resposta."],"equipe":["EQUIPE","Quem faz o quê, e quando."],"estoque":["ESTOQUE","O que entra, o que sai, o que falta."],"financeiro":["FINANCEIRO","O que foi vendido, pago e recebido."],"entrega":["ENTREGA","Do balcão até a porta do cliente."]},"ex":{"vendas":"O pedido que chega pelo WhatsApp entra direto no caixa. Ninguém digita de novo.","financeiro":"O que só uma pessoa sabia passa a estar numa tela que a equipe inteira entende.","estoque":"A contagem sai do papel e o estoque se atualiza a cada venda.","atendimento":"No horário de pico, um agente de IA responde o que se repete e passa para a equipe o que precisa de gente."},"antesTxt":"horas por mês, pela sua conta.","antesSem":"A fila parada no ponto. Exemplo ilustrativo.","depoisTxt":"A gente mede junto com você, na sua operação. Número, não promessa.","op":{"vendas":"Pedido do WhatsApp digitado de novo no caixa","financeiro":"Planilha que só uma pessoa entende","estoque":"Estoque conferido no papel","atendimento":"Atendimento que trava no horário de pico","outro":"Outro ponto: eu conto na conversa"},"wa":{"sem":"Oi, M9! Vim pelo site e quero o diagnóstico gratuito.","com":"Oi, M9! Passei a lente no site. Onde mais trava aqui: {g}. Pela minha conta, são {h} horas por mês. Quero o diagnóstico gratuito.","so":"Oi, M9! Passei a lente no site. Onde mais trava aqui: {g}. Quero o diagnóstico gratuito."},"waNum":"5519993966375","folha":"FOLHA","res":"horas por mês"}</script>
+
+<footer class="rodape"><a class="marca" href="#top" aria-label="M9 Oficina"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 5h24v24H5zM11 5V2M17 5V2M23 5V2M5 11H2M5 17H2M5 23H2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="21" cy="20" r="3.4" fill="#FFB238"/></svg><span>M9 <small>Oficina</small></span></a><p>Oficina is Portuguese for workshop. Based in Brazil.</p><a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a></footer>
+<div class="barra" id="barra"><a class="botao" href="#start">Start my website</a></div>
+<script id="textos" type="application/json">{"waNum":"5519993966375","email":"","aqui":"Your name here","endereco":"yourname.com","fimEnd":".com","msg":{"oi":"Hi M9!","nome":"My business is {n}.","quero":"I’m interested in {q}.","fim":"What ideas do you have for me?","e":" and ","assunto":"New website"},"tocar":"Play video","pausar":"Pause video","quadro":"Concept website","ensaio":["Corner Kitchen","Corner Barbers"]}</script>
 <script type="module" src="src/app.js"></script>
 </body>
 </html>
