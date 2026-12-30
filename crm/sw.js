@@ -1,10 +1,10 @@
 // Guarda só a casca do aplicativo. Conversa e cliente nunca ficam guardados aqui.
-const V = 'm9crm-3', CASCA = ['./', 'index.html', 'app.js', 'estilo.css', 'manifest.webmanifest', 'icone-192.png'];
-addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CASCA)).then(() => skipWaiting())));
+const V = 'm9crm-4', CASCA = ['./', 'index.html', 'app.js', 'estilo.css', 'manifest.webmanifest', 'icone-192.png'];
+addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CASCA.map(x => new Request(x, { cache: 'reload' })))).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('m9crm-') && x !== V).map(x => caches.delete(x)))).then(() => clients.claim())));
 addEventListener('fetch', e => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(V).then(x => x.put(e.request, c))); } return r; }).catch(async () => await caches.match(e.request, { ignoreSearch: true }) || (e.request.mode === 'navigate' ? caches.match('./') : Response.error())));
+  e.respondWith(fetch(e.request.mode === 'navigate' ? u.href : e.request, { cache: 'no-cache' }).then(r => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(V).then(x => x.put(e.request.mode === 'navigate' ? './' : e.request, c))); } return r; }).catch(async () => await caches.match(e.request, { ignoreSearch: true }) || (e.request.mode === 'navigate' ? caches.match('./') : Response.error())));
 });
 addEventListener('push', e => e.waitUntil((async () => {
   let d = {}; try { d = e.data.json(); } catch (x) {} const l = Number(d.l) || 0, tag = l ? 'c' + l : 'geral';
