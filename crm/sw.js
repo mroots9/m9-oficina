@@ -1,5 +1,5 @@
 // Guarda só a casca do aplicativo. Conversa e cliente nunca ficam guardados aqui.
-const V = 'm9crm-2', CASCA = ['./', 'index.html', 'app.js', 'estilo.css', 'manifest.webmanifest', 'icone-192.png'];
+const V = 'm9crm-3', CASCA = ['./', 'index.html', 'app.js', 'estilo.css', 'manifest.webmanifest', 'icone-192.png'];
 addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CASCA)).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('m9crm-') && x !== V).map(x => caches.delete(x)))).then(() => clients.claim())));
 addEventListener('fetch', e => {
